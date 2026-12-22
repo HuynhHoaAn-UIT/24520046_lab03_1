@@ -4,15 +4,14 @@ import android.database.Cursor;
 import android.os.Bundle;
 import android.widget.ArrayAdapter;
 import android.widget.ListView;
-
-import androidx.appcompat.app.AppCompatActivity;
+import android.app.Activity;
 
 import java.util.ArrayList;
 import java.util.List;
 
 import vn.edu.uit.lab03_2_1.adapter.DbAdapter;
 
-public class MainActivity extends AppCompatActivity {
+public class MainActivity extends Activity {
     private DbAdapter dbAdapter;
     private List<String> users;
 
@@ -26,7 +25,7 @@ public class MainActivity extends AppCompatActivity {
         dbAdapter.deleteAllUsers();
 
         for (int i = 0; i < 10; i++) {
-            dbAdapter.createUser("Nguy\u1ec5n V\u0103n An " + i);
+            dbAdapter.createUser("Nguyễn Văn An " + i);
         }
 
         users = getData();
